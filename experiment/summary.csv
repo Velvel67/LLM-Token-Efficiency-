@@ -1,0 +1,4 @@
+style,questions,correct,yes,no,inputs,outputs,total,saved_pct,median_ms
+Verbose,24,8,1,15,1141,94,1235,0.0,31.52
+Concise,24,16,4,19,373,54,427,65.43,18.98
+Structured,24,1,0,2,493,165,658,46.72,66.24

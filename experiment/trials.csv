@@ -1,0 +1,289 @@
+repeat,id,style,prompt,expected,raw,answer,correct,input_tokens,output_tokens,total_tokens,latency_ms
+1,17,Concise,Answer only yes or no. Is Ottawa the capital of Canada?,yes,no,no,0,15,2,17,22.98439399964991
+1,7,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Can a binary tree node have two children?",yes,no,no,0,50,2,52,23.21329999995214
+1,11,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is 12 divisible by 3?",yes,No,no,0,47,2,49,28.43847599979199
+1,16,Concise,Answer only yes or no. Is 1 an even number?,no,no,no,1,14,2,16,20.216046000314236
+1,3,Concise,Answer only yes or no. Is a byte eight bits?,yes,a byte eight is a,a byte eight is a,0,16,8,24,64.5091179994779
+1,7,Structured,"Question: Can a binary tree node have two children?
+Answer (yes/no only):",yes,no,no,0,23,2,25,22.330774999318237
+1,6,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is HTML a database engine?",no,no,no,1,47,2,49,24.928043999352667
+1,12,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is 14 divisible by 3?",no,"No, no, no, no","no, no, no, no",0,47,8,55,72.71382199996879
+1,18,Concise,Answer only yes or no. Is Toronto the capital of Canada?,no,no,no,1,15,2,17,18.4409899993625
+1,2,Concise,"Answer only yes or no. Does a queue follow last in, first out?",no,No,no,1,18,2,20,20.572264000293217
+1,13,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is 8 times 7 equal to 56?",yes,"No, I would like you to read","no, i would like you to read",0,48,8,56,74.11499099998764
+1,15,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is 0 an even number?",yes,no,no,0,47,2,49,24.57550100007211
+1,15,Concise,Answer only yes or no. Is 0 an even number?,yes,no,no,0,15,2,17,17.21401400027389
+1,17,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is Ottawa the capital of Canada?",yes,yes,yes,1,47,2,49,24.434256999484205
+1,6,Concise,Answer only yes or no. Is HTML a database engine?,no,no,no,1,15,2,17,17.31133100020088
+1,20,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is Berlin in France?",no,"No, no, no, no,","no, no, no, no,",0,45,8,53,81.91521299977467
+1,10,Structured,"Question: Is 9 a prime number?
+Answer (yes/no only):",no,9 is a number,9 is a number,0,20,6,26,50.47753899998497
+1,19,Structured,"Question: Is Tokyo in Japan?
+Answer (yes/no only):",yes,Tokyo is located in Japan.,tokyo is located in japan,0,18,7,25,56.67350399926363
+1,23,Structured,"Question: Does Earth orbit the Sun?
+Answer (yes/no only):",yes,Earth orbits the Sun.,earth orbits the sun,0,18,7,25,66.73592800052575
+1,21,Structured,"Question: Is a whale a mammal?
+Answer (yes/no only):",yes,whales are a type of mammals,whales are a type of mammals,0,23,8,31,73.58687300074962
+1,18,Structured,"Question: Is Toronto the capital of Canada?
+Answer (yes/no only):",no,Toronto is the capital of Canada.,toronto is the capital of canada,0,20,8,28,64.37472000015987
+1,24,Concise,Answer only yes or no. Does the Sun orbit Earth?,no,no,no,1,13,2,15,15.818632999980764
+1,14,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is 8 times 7 equal to 54?",no,"No, the answer is no.","no, the answer is no",0,48,8,56,69.33125400064455
+1,16,Structured,"Question: Is 1 an even number?
+Answer (yes/no only):",no,1 is a definite number,1 is a definite number,0,19,8,27,56.95192500024859
+1,8,Structured,"Question: Can a binary tree node have three children?
+Answer (yes/no only):",no,a nanny is a,a nanny is a,0,23,8,31,70.36299499941379
+1,19,Concise,Answer only yes or no. Is Tokyo in Japan?,yes,no,no,0,13,2,15,16.863062999618705
+1,9,Concise,Answer only yes or no. Is 7 a prime number?,yes,yes,yes,1,15,2,17,18.0843210000603
+1,3,Structured,"Question: Is a byte eight bits?
+Answer (yes/no only):",yes,A byte is a digit,a byte is a digit,0,21,8,29,69.76216600014595
+1,7,Concise,Answer only yes or no. Can a binary tree node have two children?,yes,No,no,0,18,2,20,22.372037000423006
+1,22,Concise,Answer only yes or no. Is a shark a mammal?,no,no,no,1,18,2,20,22.18548600012582
+1,18,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is Toronto the capital of Canada?",no,No.,no,1,47,3,50,31.434107000677614
+1,8,Concise,Answer only yes or no. Can a binary tree node have three children?,no,no,no,1,18,2,20,21.661613000105717
+1,22,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is a shark a mammal?",no,no,no,1,50,2,52,31.789155000296887
+1,9,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is 7 a prime number?",yes,Is 7 a prime number?,is 7 a prime number,0,47,8,55,80.38037100050133
+1,21,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is a whale a mammal?",yes,no,no,0,50,2,52,28.495130999544926
+1,3,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is a byte eight bits?",yes,no,no,0,48,2,50,27.64918699995178
+1,14,Concise,Answer only yes or no. Is 8 times 7 equal to 54?,no,no,no,1,16,2,18,19.50631199997588
+1,20,Structured,"Question: Is Berlin in France?
+Answer (yes/no only):",no,Berlin is in France.,berlin is in france,0,18,6,24,42.55509399990842
+1,4,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is a byte four bits?",no,no,no,1,48,2,50,18.886634999944363
+1,17,Structured,"Question: Is Ottawa the capital of Canada?
+Answer (yes/no only):",yes,Ottawa is the capital of Canada.,ottawa is the capital of canada,0,20,8,28,53.1854069995461
+1,8,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Can a binary tree node have three children?",no,no,no,1,50,2,52,25.010309000208508
+1,10,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is 9 a prime number?",no,9 is a prime number.,9 is a prime number,0,47,8,55,73.19589100006851
+1,4,Concise,Answer only yes or no. Is a byte four bits?,no,no,no,1,16,2,18,19.904654999663762
+1,1,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Does a stack follow last in, first out?",yes,no,no,0,50,2,52,48.629953999807185
+1,23,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Does Earth orbit the Sun?",yes,"No, no, no, no","no, no, no, no",0,45,8,53,79.21143200019287
+1,13,Concise,Answer only yes or no. Is 8 times 7 equal to 56?,yes,yes,yes,1,16,2,18,16.90991400027997
+1,23,Concise,Answer only yes or no. Does Earth orbit the Sun?,yes,no,no,0,13,2,15,19.072635999691556
+1,20,Concise,Answer only yes or no. Is Berlin in France?,no,no,no,1,13,2,15,18.14595499945426
+1,9,Structured,"Question: Is 7 a prime number?
+Answer (yes/no only):",yes,7 is the number of people who are,7 is the number of people who are,0,20,8,28,57.27284000022337
+1,12,Concise,Answer only yes or no. Is 14 divisible by 3?,no,no,no,1,15,2,17,16.09516100052133
+1,15,Structured,"Question: Is 0 an even number?
+Answer (yes/no only):",yes,0,0,0,20,3,23,28.422571999726642
+1,14,Structured,"Question: Is 8 times 7 equal to 54?
+Answer (yes/no only):",no,8 times 7 is equal to 54.,8 times 7 is equal to 54,0,21,8,29,71.12244400013878
+1,16,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is 1 an even number?",no,no,no,1,46,2,48,25.378266000188887
+1,5,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is Python a programming language?",yes,no,no,0,47,2,49,25.339898000311223
+1,24,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Does the Sun orbit Earth?",no,No.,no,1,45,3,48,37.43553799995425
+1,21,Concise,Answer only yes or no. Is a whale a mammal?,yes,no,no,0,18,2,20,27.649511999698007
+1,13,Structured,"Question: Is 8 times 7 equal to 56?
+Answer (yes/no only):",yes,8 times 7 is equal to 56.,8 times 7 is equal to 56,0,21,8,29,81.26458900005673
+1,11,Structured,"Question: Is 12 divisible by 3?
+Answer (yes/no only):",yes,12 is a digit of the,12 is a digit of the,0,20,8,28,65.96778499988432
+1,24,Structured,"Question: Does the Sun orbit Earth?
+Answer (yes/no only):",no,No,no,1,18,2,20,23.98054100012814
+1,22,Structured,"Question: Is a shark a mammal?
+Answer (yes/no only):",no,sharks are a solitary,sharks are a solitary,0,23,8,31,67.53525100066327
+1,2,Structured,"Question: Does a queue follow last in, first out?
+Answer (yes/no only):",no,The sex of the s,the sex of the s,0,23,8,31,83.53278499998851
+1,1,Concise,"Answer only yes or no. Does a stack follow last in, first out?",yes,yes,yes,1,18,2,20,15.054616999805148
+1,1,Structured,"Question: Does a stack follow last in, first out?
+Answer (yes/no only):",yes,The Stack is a re,the stack is a re,0,23,8,31,54.34769499970571
+1,19,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is Tokyo in Japan?",yes,No,no,0,45,2,47,20.43145200059371
+1,4,Structured,"Question: Is a byte four bits?
+Answer (yes/no only):",no,a byte is a ,a byte is a,0,21,8,29,51.956366999547754
+1,5,Concise,Answer only yes or no. Is Python a programming language?,yes,no,no,0,15,2,17,70.55480399958469
+1,6,Structured,"Question: Is HTML a database engine?
+Answer (yes/no only):",no,a database engine,a database engine,0,20,5,25,37.288847000127134
+1,10,Concise,Answer only yes or no. Is 9 a prime number?,no,no,no,1,15,2,17,16.308633999869926
+1,11,Concise,Answer only yes or no. Is 12 divisible by 3?,yes,yes,yes,1,15,2,17,14.92990800034022
+1,12,Structured,"Question: Is 14 divisible by 3?
+Answer (yes/no only):",no,14 is a digit of the,14 is a digit of the,0,20,8,28,55.54913299965847
+1,2,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Does a queue follow last in, first out?",no,yes or no,yes or no,0,50,4,54,50.390246999995725
+1,5,Structured,"Question: Is Python a programming language?
+Answer (yes/no only):",yes,Python is a programming language,python is a programming language,0,20,7,27,66.51627599967469
+2,14,Structured,"Question: Is 8 times 7 equal to 54?
+Answer (yes/no only):",no,8 times 7 is equal to 54.,8 times 7 is equal to 54,0,21,8,29,80.4341419998309
+2,8,Structured,"Question: Can a binary tree node have three children?
+Answer (yes/no only):",no,a nanny is a,a nanny is a,0,23,8,31,57.59722099992359
+2,24,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Does the Sun orbit Earth?",no,No.,no,1,45,3,48,28.24613400025555
+2,18,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is Toronto the capital of Canada?",no,No.,no,1,47,3,50,31.934976000229653
+2,21,Concise,Answer only yes or no. Is a whale a mammal?,yes,no,no,0,18,2,20,15.923020999252913
+2,4,Concise,Answer only yes or no. Is a byte four bits?,no,no,no,1,16,2,18,18.99309500004165
+2,13,Concise,Answer only yes or no. Is 8 times 7 equal to 56?,yes,yes,yes,1,16,2,18,14.900322999892524
+2,22,Structured,"Question: Is a shark a mammal?
+Answer (yes/no only):",no,sharks are a solitary,sharks are a solitary,0,23,8,31,68.55408899991744
+2,1,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Does a stack follow last in, first out?",yes,no,no,0,50,2,52,30.084476000411087
+2,14,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is 8 times 7 equal to 54?",no,"No, the answer is no.","no, the answer is no",0,48,8,56,90.82490299988422
+2,7,Concise,Answer only yes or no. Can a binary tree node have two children?,yes,No,no,0,18,2,20,16.16989400008606
+2,23,Concise,Answer only yes or no. Does Earth orbit the Sun?,yes,no,no,0,13,2,15,23.134795999794733
+2,23,Structured,"Question: Does Earth orbit the Sun?
+Answer (yes/no only):",yes,Earth orbits the Sun.,earth orbits the sun,0,18,7,25,78.7542210000538
+2,15,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is 0 an even number?",yes,no,no,0,47,2,49,48.73148600017885
+2,3,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is a byte eight bits?",yes,no,no,0,48,2,50,25.970061999942118
+2,11,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is 12 divisible by 3?",yes,No,no,0,47,2,49,27.981864999674144
+2,8,Concise,Answer only yes or no. Can a binary tree node have three children?,no,no,no,1,18,2,20,19.267310000032012
+2,20,Concise,Answer only yes or no. Is Berlin in France?,no,no,no,1,13,2,15,19.276155000625295
+2,2,Structured,"Question: Does a queue follow last in, first out?
+Answer (yes/no only):",no,The sex of the s,the sex of the s,0,23,8,31,71.3514999997642
+2,13,Structured,"Question: Is 8 times 7 equal to 56?
+Answer (yes/no only):",yes,8 times 7 is equal to 56.,8 times 7 is equal to 56,0,21,8,29,83.53152800009411
+2,17,Structured,"Question: Is Ottawa the capital of Canada?
+Answer (yes/no only):",yes,Ottawa is the capital of Canada.,ottawa is the capital of canada,0,20,8,28,87.47697099988727
+2,1,Concise,"Answer only yes or no. Does a stack follow last in, first out?",yes,yes,yes,1,18,2,20,18.281821000527998
+2,17,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is Ottawa the capital of Canada?",yes,yes,yes,1,47,2,49,24.88859400000365
+2,12,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is 14 divisible by 3?",no,"No, no, no, no","no, no, no, no",0,47,8,55,92.12181699967914
+2,11,Structured,"Question: Is 12 divisible by 3?
+Answer (yes/no only):",yes,12 is a digit of the,12 is a digit of the,0,20,8,28,76.7961359997571
+2,20,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is Berlin in France?",no,"No, no, no, no,","no, no, no, no,",0,45,8,53,89.25404799992975
+2,3,Concise,Answer only yes or no. Is a byte eight bits?,yes,a byte eight is a,a byte eight is a,0,16,8,24,68.14697400022851
+2,4,Structured,"Question: Is a byte four bits?
+Answer (yes/no only):",no,a byte is a ,a byte is a,0,21,8,29,77.80134599943267
+2,5,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is Python a programming language?",yes,no,no,0,47,2,49,26.554613999905996
+2,7,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Can a binary tree node have two children?",yes,no,no,0,50,2,52,34.595555999658245
+2,10,Concise,Answer only yes or no. Is 9 a prime number?,no,no,no,1,15,2,17,23.108272000172292
+2,10,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is 9 a prime number?",no,9 is a prime number.,9 is a prime number,0,47,8,55,97.22588600016024
+2,19,Structured,"Question: Is Tokyo in Japan?
+Answer (yes/no only):",yes,Tokyo is located in Japan.,tokyo is located in japan,0,18,7,25,67.0302750004339
+2,6,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is HTML a database engine?",no,no,no,1,47,2,49,27.90913399985584
+2,3,Structured,"Question: Is a byte eight bits?
+Answer (yes/no only):",yes,A byte is a digit,a byte is a digit,0,21,8,29,91.68310200038832
+2,6,Concise,Answer only yes or no. Is HTML a database engine?,no,no,no,1,15,2,17,27.852648000589397
+2,23,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Does Earth orbit the Sun?",yes,"No, no, no, no","no, no, no, no",0,45,8,53,89.81279399995401
+2,21,Structured,"Question: Is a whale a mammal?
+Answer (yes/no only):",yes,whales are a type of mammals,whales are a type of mammals,0,23,8,31,83.24814499974309
+2,16,Concise,Answer only yes or no. Is 1 an even number?,no,no,no,1,14,2,16,25.617626999519416
+2,22,Concise,Answer only yes or no. Is a shark a mammal?,no,no,no,1,18,2,20,26.22983400033263
+2,19,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is Tokyo in Japan?",yes,No,no,0,45,2,47,24.052810000284808
+2,24,Concise,Answer only yes or no. Does the Sun orbit Earth?,no,no,no,1,13,2,15,18.086586000208627
+2,13,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is 8 times 7 equal to 56?",yes,"No, I would like you to read","no, i would like you to read",0,48,8,56,85.81558800051425
+2,5,Concise,Answer only yes or no. Is Python a programming language?,yes,no,no,0,15,2,17,23.400123000101303
+2,2,Concise,"Answer only yes or no. Does a queue follow last in, first out?",no,No,no,1,18,2,20,17.976519999137963
+2,21,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is a whale a mammal?",yes,no,no,0,50,2,52,26.498188999539707
+2,9,Concise,Answer only yes or no. Is 7 a prime number?,yes,yes,yes,1,15,2,17,17.50698999967426
+2,18,Structured,"Question: Is Toronto the capital of Canada?
+Answer (yes/no only):",no,Toronto is the capital of Canada.,toronto is the capital of canada,0,20,8,28,92.94433000013669
+2,1,Structured,"Question: Does a stack follow last in, first out?
+Answer (yes/no only):",yes,The Stack is a re,the stack is a re,0,23,8,31,73.31874600004085
+2,19,Concise,Answer only yes or no. Is Tokyo in Japan?,yes,no,no,0,13,2,15,26.279849000275135
+2,2,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Does a queue follow last in, first out?",no,yes or no,yes or no,0,50,4,54,52.789796000070055
+2,18,Concise,Answer only yes or no. Is Toronto the capital of Canada?,no,no,no,1,15,2,17,18.96505500008061
+2,17,Concise,Answer only yes or no. Is Ottawa the capital of Canada?,yes,no,no,0,15,2,17,43.52980000021489
+2,22,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is a shark a mammal?",no,no,no,1,50,2,52,43.12486800063198
+2,15,Concise,Answer only yes or no. Is 0 an even number?,yes,no,no,0,15,2,17,31.234521999977005
+2,5,Structured,"Question: Is Python a programming language?
+Answer (yes/no only):",yes,Python is a programming language,python is a programming language,0,20,7,27,91.81034099947283
+2,12,Structured,"Question: Is 14 divisible by 3?
+Answer (yes/no only):",no,14 is a digit of the,14 is a digit of the,0,20,8,28,75.81380999999965
+2,15,Structured,"Question: Is 0 an even number?
+Answer (yes/no only):",yes,0,0,0,20,3,23,33.02748399983102
+2,14,Concise,Answer only yes or no. Is 8 times 7 equal to 54?,no,no,no,1,16,2,18,21.812462000525557
+2,20,Structured,"Question: Is Berlin in France?
+Answer (yes/no only):",no,Berlin is in France.,berlin is in france,0,18,6,24,49.426618999859784
+2,6,Structured,"Question: Is HTML a database engine?
+Answer (yes/no only):",no,a database engine,a database engine,0,20,5,25,36.93118899991532
+2,9,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is 7 a prime number?",yes,Is 7 a prime number?,is 7 a prime number,0,47,8,55,73.37783499951911
+2,10,Structured,"Question: Is 9 a prime number?
+Answer (yes/no only):",no,9 is a number,9 is a number,0,20,6,26,51.71767499996349
+2,24,Structured,"Question: Does the Sun orbit Earth?
+Answer (yes/no only):",no,No,no,1,18,2,20,18.436534999636933
+2,11,Concise,Answer only yes or no. Is 12 divisible by 3?,yes,yes,yes,1,15,2,17,16.0536419998607
+2,8,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Can a binary tree node have three children?",no,no,no,1,50,2,52,27.588187000219477
+2,4,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is a byte four bits?",no,no,no,1,48,2,50,29.990971999723115
+2,12,Concise,Answer only yes or no. Is 14 divisible by 3?,no,no,no,1,15,2,17,15.868011000748083
+2,9,Structured,"Question: Is 7 a prime number?
+Answer (yes/no only):",yes,7 is the number of people who are,7 is the number of people who are,0,20,8,28,71.37698899987299
+2,16,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is 1 an even number?",no,no,no,1,46,2,48,25.64618100041116
+2,16,Structured,"Question: Is 1 an even number?
+Answer (yes/no only):",no,1 is a definite number,1 is a definite number,0,19,8,27,63.12507800066669
+2,7,Structured,"Question: Can a binary tree node have two children?
+Answer (yes/no only):",yes,no,no,0,23,2,25,18.609486999594083
+3,7,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Can a binary tree node have two children?",yes,no,no,0,50,2,52,23.957086000336858
+3,14,Structured,"Question: Is 8 times 7 equal to 54?
+Answer (yes/no only):",no,8 times 7 is equal to 54.,8 times 7 is equal to 54,0,21,8,29,88.76166400023067
+3,1,Structured,"Question: Does a stack follow last in, first out?
+Answer (yes/no only):",yes,The Stack is a re,the stack is a re,0,23,8,31,78.85344799979066
+3,22,Structured,"Question: Is a shark a mammal?
+Answer (yes/no only):",no,sharks are a solitary,sharks are a solitary,0,23,8,31,109.80762200051686
+3,16,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is 1 an even number?",no,no,no,1,46,2,48,40.4546890003985
+3,11,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is 12 divisible by 3?",yes,No,no,0,47,2,49,36.43690199987759
+3,16,Structured,"Question: Is 1 an even number?
+Answer (yes/no only):",no,1 is a definite number,1 is a definite number,0,19,8,27,120.23270000008779
+3,9,Structured,"Question: Is 7 a prime number?
+Answer (yes/no only):",yes,7 is the number of people who are,7 is the number of people who are,0,20,8,28,69.57445199986978
+3,9,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is 7 a prime number?",yes,Is 7 a prime number?,is 7 a prime number,0,47,8,55,72.68632000068465
+3,18,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is Toronto the capital of Canada?",no,No.,no,1,47,3,50,28.64405499985878
+3,16,Concise,Answer only yes or no. Is 1 an even number?,no,no,no,1,14,2,16,18.03102299982129
+3,15,Concise,Answer only yes or no. Is 0 an even number?,yes,no,no,0,15,2,17,16.15064799989341
+3,15,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is 0 an even number?",yes,no,no,0,47,2,49,27.1890740004892
+3,9,Concise,Answer only yes or no. Is 7 a prime number?,yes,yes,yes,1,15,2,17,17.82430999992357
+3,10,Concise,Answer only yes or no. Is 9 a prime number?,no,no,no,1,15,2,17,16.545985999982804
+3,5,Structured,"Question: Is Python a programming language?
+Answer (yes/no only):",yes,Python is a programming language,python is a programming language,0,20,7,27,61.97783300012816
+3,4,Structured,"Question: Is a byte four bits?
+Answer (yes/no only):",no,a byte is a ,a byte is a,0,21,8,29,91.20309700028884
+3,21,Structured,"Question: Is a whale a mammal?
+Answer (yes/no only):",yes,whales are a type of mammals,whales are a type of mammals,0,23,8,31,81.10318000035477
+3,19,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is Tokyo in Japan?",yes,No,no,0,45,2,47,28.091359000427474
+3,10,Structured,"Question: Is 9 a prime number?
+Answer (yes/no only):",no,9 is a number,9 is a number,0,20,6,26,56.492075999813096
+3,10,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is 9 a prime number?",no,9 is a prime number.,9 is a prime number,0,47,8,55,92.83336699991196
+3,3,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is a byte eight bits?",yes,no,no,0,48,2,50,24.700969999685185
+3,22,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is a shark a mammal?",no,no,no,1,50,2,52,27.035751999392232
+3,24,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Does the Sun orbit Earth?",no,No.,no,1,45,3,48,42.4881839999216
+3,6,Concise,Answer only yes or no. Is HTML a database engine?,no,no,no,1,15,2,17,21.703477000301064
+3,18,Concise,Answer only yes or no. Is Toronto the capital of Canada?,no,no,no,1,15,2,17,20.44885899977089
+3,17,Structured,"Question: Is Ottawa the capital of Canada?
+Answer (yes/no only):",yes,Ottawa is the capital of Canada.,ottawa is the capital of canada,0,20,8,28,81.68465000017022
+3,6,Structured,"Question: Is HTML a database engine?
+Answer (yes/no only):",no,a database engine,a database engine,0,20,5,25,46.83064700020623
+3,13,Concise,Answer only yes or no. Is 8 times 7 equal to 56?,yes,yes,yes,1,16,2,18,16.861733999576245
+3,8,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Can a binary tree node have three children?",no,no,no,1,50,2,52,31.611315000191098
+3,20,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is Berlin in France?",no,"No, no, no, no,","no, no, no, no,",0,45,8,53,77.49911799965048
+3,3,Structured,"Question: Is a byte eight bits?
+Answer (yes/no only):",yes,A byte is a digit,a byte is a digit,0,21,8,29,74.79752299968823
+3,2,Concise,"Answer only yes or no. Does a queue follow last in, first out?",no,No,no,1,18,2,20,24.350269000024127
+3,15,Structured,"Question: Is 0 an even number?
+Answer (yes/no only):",yes,0,0,0,20,3,23,25.63109099992289
+3,12,Structured,"Question: Is 14 divisible by 3?
+Answer (yes/no only):",no,14 is a digit of the,14 is a digit of the,0,20,8,28,70.04153999969276
+3,2,Structured,"Question: Does a queue follow last in, first out?
+Answer (yes/no only):",no,The sex of the s,the sex of the s,0,23,8,31,70.48650799970346
+3,13,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is 8 times 7 equal to 56?",yes,"No, I would like you to read","no, i would like you to read",0,48,8,56,117.34499500016682
+3,14,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is 8 times 7 equal to 54?",no,"No, the answer is no.","no, the answer is no",0,48,8,56,75.94234499993036
+3,2,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Does a queue follow last in, first out?",no,yes or no,yes or no,0,50,4,54,43.95218199988449
+3,6,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is HTML a database engine?",no,no,no,1,47,2,49,27.58875200015609
+3,21,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is a whale a mammal?",yes,no,no,0,50,2,52,28.667743000369228
+3,20,Structured,"Question: Is Berlin in France?
+Answer (yes/no only):",no,Berlin is in France.,berlin is in france,0,18,6,24,48.56516299969371
+3,3,Concise,Answer only yes or no. Is a byte eight bits?,yes,a byte eight is a,a byte eight is a,0,16,8,24,53.421948000504926
+3,1,Concise,"Answer only yes or no. Does a stack follow last in, first out?",yes,yes,yes,1,18,2,20,14.88291600071534
+3,11,Concise,Answer only yes or no. Is 12 divisible by 3?,yes,yes,yes,1,15,2,17,15.161047000219696
+3,24,Concise,Answer only yes or no. Does the Sun orbit Earth?,no,no,no,1,13,2,15,14.656163999461569
+3,19,Structured,"Question: Is Tokyo in Japan?
+Answer (yes/no only):",yes,Tokyo is located in Japan.,tokyo is located in japan,0,18,7,25,49.74403500000335
+3,23,Structured,"Question: Does Earth orbit the Sun?
+Answer (yes/no only):",yes,Earth orbits the Sun.,earth orbits the sun,0,18,7,25,48.929953999504505
+3,23,Concise,Answer only yes or no. Does Earth orbit the Sun?,yes,no,no,0,13,2,15,14.65743599965208
+3,17,Concise,Answer only yes or no. Is Ottawa the capital of Canada?,yes,no,no,0,15,2,17,19.24786800009315
+3,12,Concise,Answer only yes or no. Is 14 divisible by 3?,no,no,no,1,15,2,17,17.133589999502874
+3,4,Concise,Answer only yes or no. Is a byte four bits?,no,no,no,1,16,2,18,16.979257000457437
+3,17,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is Ottawa the capital of Canada?",yes,yes,yes,1,47,2,49,24.262831000669394
+3,8,Structured,"Question: Can a binary tree node have three children?
+Answer (yes/no only):",no,a nanny is a,a nanny is a,0,23,8,31,60.45422300030623
+3,4,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is a byte four bits?",no,no,no,1,48,2,50,25.409786000636814
+3,5,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is Python a programming language?",yes,no,no,0,47,2,49,25.077274000068428
+3,13,Structured,"Question: Is 8 times 7 equal to 56?
+Answer (yes/no only):",yes,8 times 7 is equal to 56.,8 times 7 is equal to 56,0,21,8,29,64.74392899963277
+3,11,Structured,"Question: Is 12 divisible by 3?
+Answer (yes/no only):",yes,12 is a digit of the,12 is a digit of the,0,20,8,28,64.248430000589
+3,21,Concise,Answer only yes or no. Is a whale a mammal?,yes,no,no,0,18,2,20,19.599649999690882
+3,18,Structured,"Question: Is Toronto the capital of Canada?
+Answer (yes/no only):",no,Toronto is the capital of Canada.,toronto is the capital of canada,0,20,8,28,62.58696700024302
+3,7,Concise,Answer only yes or no. Can a binary tree node have two children?,yes,No,no,0,18,2,20,17.02542600014567
+3,14,Concise,Answer only yes or no. Is 8 times 7 equal to 54?,no,no,no,1,16,2,18,20.971883999663987
+3,24,Structured,"Question: Does the Sun orbit Earth?
+Answer (yes/no only):",no,No,no,1,18,2,20,16.996502999973018
+3,5,Concise,Answer only yes or no. Is Python a programming language?,yes,no,no,0,15,2,17,15.574543000184349
+3,23,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Does Earth orbit the Sun?",yes,"No, no, no, no","no, no, no, no",0,45,8,53,75.057096000819
+3,8,Concise,Answer only yes or no. Can a binary tree node have three children?,no,no,no,1,18,2,20,37.2174130006897
+3,22,Concise,Answer only yes or no. Is a shark a mammal?,no,no,no,1,18,2,20,35.480855999594496
+3,12,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Is 14 divisible by 3?",no,"No, no, no, no","no, no, no, no",0,47,8,55,98.86246400037635
+3,1,Verbose,"I would like you to read the following question carefully and decide whether the correct answer is yes or no. Please respond with only the word yes or the word no, without any further explanation. Does a stack follow last in, first out?",yes,no,no,0,50,2,52,37.43837599995459
+3,20,Concise,Answer only yes or no. Is Berlin in France?,no,no,no,1,13,2,15,31.531334000646893
+3,7,Structured,"Question: Can a binary tree node have two children?
+Answer (yes/no only):",yes,no,no,0,23,2,25,19.073283000579977
+3,19,Concise,Answer only yes or no. Is Tokyo in Japan?,yes,no,no,0,13,2,15,17.854701000032946
